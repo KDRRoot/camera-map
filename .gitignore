@@ -1,0 +1,14 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Данные пользователя — не публиковать
+cameras.csv
+settings.json
+backup/
+*.tmp
